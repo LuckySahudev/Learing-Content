@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+.box{
+    background-color: rgb(217, 217, 231);
+    padding: 10px;
+    border: solid 2px lightgray;
+    border-radius: 10px;
+}
+p{
+    font-size: small;
+}

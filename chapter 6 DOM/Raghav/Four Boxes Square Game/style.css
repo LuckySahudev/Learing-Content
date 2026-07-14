@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100vh;
+    width: 100vw;
+}
+#main{
+   
+    height: 100%;
+    width: 100%;
+    display: grid;
+
+    /* 2x2 grid */
+    /* grid-template-columns: repeat(2, 200px);
+    grid-template-rows: repeat(2, 200px); */
+
+    grid-template-columns: 200px 200px;
+    grid-template-rows: 200px 200px;
+
+    /* center the grid */
+    justify-content: center;
+    align-content: center;
+
+    gap: 10px;
+
+}
+.shape{
+    border: 2px solid black;
+    font-family: 'Mountserrat';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

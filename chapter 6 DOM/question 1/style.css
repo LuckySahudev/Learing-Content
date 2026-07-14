@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    
+    padding: 10px;
+    display: flex;
+    justify-content:center;
+    height: 20vh;
+    width: 40vw;
+    background-color: antiquewhite;
+    color: rgb(110, 104, 104);
+    border: solid 2px lightgray;
+    border-radius: 10px;
+}

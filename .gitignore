@@ -1,4 +1,3 @@
-chapter4 props/
 chapter5 funtion and hook/
 chapter6 usestate/
 chapter7 two way binding and form/
@@ -6,6 +5,8 @@ Project/
 chapter8 local storage/
 chapter9 api calling/
 chapter10 useeffect/
+chapter11 router DOM basic/
+chapter12 advance routing/
 
 # Dependencies
 node_modules/

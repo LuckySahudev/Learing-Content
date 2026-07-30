@@ -13,3 +13,5 @@
 # Optional package manager stores
 .pnpm-store/
 .yarn/
+node_modules/
+.env

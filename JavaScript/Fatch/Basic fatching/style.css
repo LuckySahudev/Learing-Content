@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#para{
+    padding: 12px;
+    height: 30vh;
+    width: 100%;
+    background-color: rgb(139, 173, 139);
+    color: white;
+}

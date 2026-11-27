@@ -1,0 +1,5 @@
+console.log(Math.abs(-7))
+console.log(Math.max( 2 , 3 , 4 ,3))
+console.log(Math.min(8,3 ,4 ,3))
+console.log(Math.pow(2,10))
+console.log(Math.sqrt(3.14))

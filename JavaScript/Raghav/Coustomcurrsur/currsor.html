@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        #main{
+            height: 100vh;
+            width: 100vw;
+            background-color: #5f5656;
+        }
+        #cursor{
+             position: relative;
+             height: 20px;
+             width: 20px;
+             border: solid black 2px;
+             border-radius: 50%;
+             background-color: rgb(144, 43, 58);
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="cursor"></div>
+    </div>
+    
+
+    <script>
+        let crsr = document.getElementById("cursor");
+        let main = document.getElementById("main");
+
+        main.addEventListener("mousemove",function(codinate){
+            // console.log(codi.x,codi.y)
+            crsr.style.left = (codinate.x - 10) +"px";
+            crsr.style.top = (codinate.y - 10) +"px";
+        })
+    </script>   
+
+</body>
+</html>

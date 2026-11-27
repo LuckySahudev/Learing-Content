@@ -1,0 +1,25 @@
+Project/
+chapter9 api calling/
+chapter10 useeffect/
+chapter11 router DOM basic/
+chapter12 advance routing/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

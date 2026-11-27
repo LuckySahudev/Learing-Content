@@ -1,0 +1,56 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: black;
+}
+
+.container{
+  background-color: #aaa;
+  border-radius: 1rem;
+  padding: 2rem;
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.digit{
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  width: 100%;
+  font-size: 8rem;
+  font-weight: 600;
+}
+
+.container button , .container2 button{
+  padding: 8px 16px;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  border: none;
+  margin: 5px;
+}
+
+
+.container2{
+  margin-top: 20px;
+  background-color: #aaa;
+  border-radius: 1rem;
+  padding: 2rem;
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: 30px;
+  font-weight: 600;
+}

@@ -1,0 +1,17 @@
+# Editor settings
+.vscode/
+.idea/
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache
+.npm/
+
+# Optional package manager stores
+.pnpm-store/
+.yarn/
+node_modules/
+.env
